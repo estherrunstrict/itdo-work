@@ -6,6 +6,18 @@ Examples use sample content. Live AI and personal records belong in the private
 workspace at `https://itdo.work/control/`, behind Cloudflare Access and the
 application's personal sign-in.
 
+## Homepage since 2026-11-30: architecture walkthrough
+
+`index.html` now explains how itdo. works (Jae's request): a hero made from a photo of the real living-room
+sideboard, the four-layer architecture, four device flows with redrawn app screens (diary app → blog, Slack,
+KakaoTalk → morning brief, routine → WiiM Amp) and the six-step agent flow. It uses only `home.css`,
+`home-apps.css`, `home.js`, `businesses.css` and `assets/home/`; the business directory block and its markers
+are unchanged, so `scripts/build-business-pages.py` still works. `styles.css`, `site.js`, `devices.css` and
+`agent-system.css` remain for the business pages and the previous homepage, which is kept in
+`../runtime/review/homepage-architecture-20261130/before/index.html`. Bump the `?v=` of the three home files in
+`index.html` when they change. The three photos in `assets/home/` were generated in Google Flow (Nano Banana) from
+Jae's own photo; all app screens show sample content. The sections below describe the previous homepage.
+
 ## Experience
 
 - A 27-second phone, tablet and speaker sequence introduces life, business and
